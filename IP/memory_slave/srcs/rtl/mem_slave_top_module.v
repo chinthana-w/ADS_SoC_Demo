@@ -1,25 +1,20 @@
 `timescale 1ns / 1ps
 
 ////////////////////////////////////////////////////////////////////////////////
-// Company:
-// Engineer:
+// mem_slave_top_module
 //
-// Create Date:   10:02:10 04/08/2014
-// Design Name:   add
-// Module Name:   E:/Uni/Semester 5/DSD/FPGA projects/adder/te45.v
-// Project Name:  adder
-// Target Device:
-// Tool versions:
-// Description:
+// AXI slave top present in this repository. Instantiates add_read,
+// add_write, data_read_write, and data_resp, and wires the AR, AW, W,
+// R, and B channels through them. It does not instantiate data_read.
 //
-// Verilog Test Fixture created by ISE for module: add
+// Default parameters in this file: ADD_ID_WIDTH 4, ADD_WIDTH 32,
+// BURST_LEN 8, BURST_SIZE 3, DATA_WIDTH 1024, BURST_TYPE 2,
+// MAX_BYTE_SIZE 128, MAX_BIT_SIZE 1024. The block design sets
+// ADD_ID_WIDTH to 5 on mem_slave_top_wrapper, whose source is not here.
 //
-// Dependencies:
-//
-// Revision:
-// Revision 0.01 - File Created
-// Additional Comments:
-//
+// The header that used to be in this slot was an ISE test-fixture
+// template for a different module ("add") dated 10:02:10 04/08/2014.
+// No author is recorded in this file.
 ////////////////////////////////////////////////////////////////////////////////
 
 module mem_slave_top_module(

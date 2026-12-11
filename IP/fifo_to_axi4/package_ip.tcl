@@ -1,3 +1,11 @@
+# Package xilinx.com:user:fifo_to_axi4:1.0 for part xc7z045ffg900-2,
+# board part xilinx.com:zc706:part0:1.4.
+# Adds ./srcs/fifo_to_axi4.sv, which is not in this repository, then
+# maps a master fifo_read interface onto fifo_rd_data_i, fifo_rd_en_o,
+# and fifo_empty_i and associates that bus with clk. The packaged
+# component.xml also lists start, idle, base_addr, buff_size,
+# write_size, and fifo_data_count_i.
+
 create_project fifo_to_axi4 ./fifo_to_axi4 -part xc7z045ffg900-2
 set_property board_part xilinx.com:zc706:part0:1.4 [current_project]
 add_files -norecurse {./srcs/fifo_to_axi4.sv}

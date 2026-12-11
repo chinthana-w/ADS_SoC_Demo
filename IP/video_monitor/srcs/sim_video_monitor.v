@@ -9,14 +9,22 @@
 // Project Name: 
 // Target Devices: 
 // Tool Versions: 
-// Description: 
+// Description: Stimulus module named sim, not a synthesizable monitor.
+//              Clock period is 10 time units. reset starts at 1 and
+//              drops after 100 clocks. start is pulsed for one clock
+//              after 300 further clocks. Y is held at 10'h148 and
+//              CbCr at 10'h098. The instance is video_monitor, whose
+//              source srcs/video_monitor.sv is not in this repository,
+//              so this file cannot be compiled from the tree as it is.
 // 
-// Dependencies: 
+// Dependencies: video_monitor (missing; see above)
 // 
 // Revision:
 // Revision 0.01 - File Created
 // Additional Comments:
-// 
+//              Create Date in the original template header: 06/23/2019.
+//              No engineer name is filled in.
+
 //////////////////////////////////////////////////////////////////////////////////
 
 

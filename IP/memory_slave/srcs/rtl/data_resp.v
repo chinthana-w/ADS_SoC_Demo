@@ -1,14 +1,14 @@
 
 // ************************************************************************************************
 //
-// PROJECT      :   <project name where applicable>
-// PRODUCT      :   <product name where applicable>
-// FILE         :   <File Name/Module Name>
-// AUTHOR       :   <Author's name>
-// DESCRIPTION  :   <at least a short description about the module/file>
-//                  Where does this file get inputs and send outputs?
-//                  What does the guts of this file accomplish, and how does it do it?
-//                  What module(s) does this file instantiate?
+// PROJECT      :   AXI memory slave
+// PRODUCT      :   AXI memory slave
+// FILE         :   data_resp.v
+// AUTHOR       :   not recorded in this file
+// DESCRIPTION  :   Combinational write-response path. bid, bresp, and bvalid
+//                  are assigned from id_in, resp_in, and mod2_valid_in.
+//                  mod2_ready_out is assigned from bready. clk and reset are
+//                  ports and are not referenced. No submodule is instantiated.
 //
 // ************************************************************************************************
 //
@@ -16,10 +16,9 @@
 //
 //	Date			Developer	Description
 //	----			---------	-----------
-//  29 Feb 2012		user123     bug fix - <jira issue id>
-//  31 Oct 2007		userxyz		added xyz functionality - <jira issue id>
-//  ...              ...         ...
-//  ...              ...         ...
+//  The revision lines that used to be here were template placeholders
+//  (user123, userxyz, jira ids). No revision history is recorded in
+//  this file.
 //
 //**************************************************************************************************
 

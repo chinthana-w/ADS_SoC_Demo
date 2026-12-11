@@ -9,14 +9,23 @@
 // Project Name: ADS project
 // Target Devices: 
 // Tool Versions: 
-// Description: 
+// Description: Cache stub. Ports are grouped as an SIMD-facing read
+//              and write side and a main-memory side. Parameters are
+//              Mem_Address_Width 24, Mem_Word_Size 64, Words_per_Read 4.
+//              Localparams set Cache_line_size to Mem_Word_Size,
+//              N_sets to 1024, and N_ways to 8. The posedge-clk always
+//              block is empty, and create_bd.tcl does not instantiate
+//              this module. No author other than the name already in
+//              this header is recorded here.
 // 
-// Dependencies: 
+// Dependencies: none in this file
 // 
 // Revision:
 // Revision 0.01 - File Created
 // Additional Comments:
-// 
+//              The split-status and temp registers are declared and
+//              are not read or written. state is initialized to 0
+//              and is not updated.
 //////////////////////////////////////////////////////////////////////////////////
 
 

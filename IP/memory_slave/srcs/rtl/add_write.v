@@ -1,11 +1,16 @@
 
 // ************************************************************************************************
 //
-// PROJECT      :   AXI_ADDRESS_READ
-// PRODUCT      :   AXI meomory slave
-// FILE         :   <File Name/Module Name>
-// AUTHOR       :   <Author's name>
-// DESCRIPTION  :   Accepts the address from master nand holds it. If data read is not busy pass module
+// PROJECT      :   AXI_ADDRESS_WRITE
+// PRODUCT      :   AXI memory slave
+// FILE         :   add_write.v
+// AUTHOR       :   not recorded in this file
+// DESCRIPTION  :   AXI write-address channel block. Same capture and
+//                  idle/busy handshake shape as add_read, on AW* instead of
+//                  AR*. In STATE_BUSY, mod2_valid_out is held high and
+//                  awready follows mod2_ready_in. awlock, awcache, and
+//                  awprot are ports and are not sampled. The previous
+//                  header text was copied from the read-address block.
 //
 // ************************************************************************************************
 //

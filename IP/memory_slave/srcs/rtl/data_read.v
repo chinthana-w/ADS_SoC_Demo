@@ -1,11 +1,18 @@
 
 // ************************************************************************************************
 //
-// PROJECT      :   AXI_ADDRESS_READ
-// PRODUCT      :   AXI meomory slave
-// FILE         :   <File Name/Module Name>
-// AUTHOR       :   <Author's name>
-// DESCRIPTION  :   Accepts the address from master nand holds it. If data read is not busy pass module
+// PROJECT      :   AXI memory slave
+// PRODUCT      :   AXI memory slave
+// FILE         :   data_read.v
+// AUTHOR       :   not recorded in this file
+// DESCRIPTION  :   Read-data state machine (STATE_IDLE, STATE_TASK,
+//                  STATE_WAIT) that is not instantiated by
+//                  mem_slave_top_module and is not listed in
+//                  package_ip.tcl. The live `include of ../sim/param.v
+//                  points at a file that is not in this repository.
+//                  When DUMMY_MEM is 0 the TASK beat calls
+//                  $root.data_read. The header that used to be here
+//                  described add_read instead of this module.
 //
 // ************************************************************************************************
 //

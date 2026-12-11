@@ -1,3 +1,12 @@
+# Package xilinx.com:user:axi4_to_fifo:1.0 for part xc7z045ffg900-2,
+# board part xilinx.com:zc706:part0:1.4.
+# Adds ./srcs/axi4_to_fifo.sv, which is not in this repository, then
+# maps a master fifo_write interface onto fifo_wr_data_o, fifo_wr_en_o,
+# and fifo_full_i. The packaged component.xml in this directory lists
+# further ports (clk, reset, start, idle, base_addr, buff_size,
+# read_size, fifo_data_count_i, and an AXI master) that this script
+# does not redeclare.
+
 create_project axi4_to_fifo ./axi4_to_fifo -part xc7z045ffg900-2
 set_property board_part xilinx.com:zc706:part0:1.4 [current_project]
 add_files -norecurse {./srcs/axi4_to_fifo.sv}
