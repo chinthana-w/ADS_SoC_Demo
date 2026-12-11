@@ -1,11 +1,19 @@
 
 // ************************************************************************************************
 //
-// PROJECT      :   AXI_ADDRESS_READ
-// PRODUCT      :   AXI meomory slave
-// FILE         :   <File Name/Module Name>
-// AUTHOR       :   <Author's name>
-// DESCRIPTION  :   Accepts the read_address from master nand holds it. If data read is not busy pass module
+// PROJECT      :   AXI memory slave
+// PRODUCT      :   AXI memory slave
+// FILE         :   data_read_write.v
+// AUTHOR       :   not recorded in this file
+// DESCRIPTION  :   Read and write data path used by mem_slave_top_module.
+//                  Instantiates memory_module_virtual_memory (source file
+//                  memory_module_virtual_memory.sv is not in this
+//                  repository). When DUMMY_MEM is 0, initial calls
+//                  memory.memory_initialize, reads call memory.data_read,
+//                  and writes call memory.data_write. READ_DATA_DEBUG and
+//                  WRITE_DATA_DEBUG gate $display calls. Default
+//                  DATA_WIDTH is 1024. The previous header described the
+//                  address-read block.
 //
 // ************************************************************************************************
 //

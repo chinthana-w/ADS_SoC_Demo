@@ -1,3 +1,9 @@
+  // Every statement in this file is inside this comment, so the file
+  // defines no parameters. data_read.v does not include this copy; it
+  // includes ../sim/param.v, which is not in the repository. The
+  // modules that are packaged declare their parameters in the module
+  // instead.
+
   /*parameter ADD_ID_WIDTH = 4;
   parameter ADD_WIDTH = 32;
   parameter BURST_LEN = 8;

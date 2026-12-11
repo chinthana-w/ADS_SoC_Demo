@@ -2,10 +2,16 @@
 // ************************************************************************************************
 //
 // PROJECT      :   AXI_ADDRESS_READ
-// PRODUCT      :   AXI meomory slave
-// FILE         :   <File Name/Module Name>
-// AUTHOR       :   <Author's name>
-// DESCRIPTION  :   Accepts the address from master nand holds it. If data read is not busy pass module
+// PRODUCT      :   AXI memory slave
+// FILE         :   add_read.v
+// AUTHOR       :   not recorded in this file
+// DESCRIPTION  :   AXI read-address channel block. While idle, arready is
+//                  high and a valid AR beat is captured into address_out,
+//                  id_out, len_out, size_out, and burst_out. In STATE_BUSY
+//                  those registers update only when arvalid and mod2_ready_in
+//                  are both high. mod2_valid_out is high in STATE_BUSY only
+//                  when mod2_ready_in is high. arlock, arcache, and arprot
+//                  are ports and are not sampled.
 //
 // ************************************************************************************************
 //
